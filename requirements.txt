@@ -1,0 +1,15 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+PyPDF2==3.0.1
+pydantic>=1.10.0,<2.0.0  # Using v1.x which doesn't require Rust
+python-dotenv==1.0.0
+pytest==7.4.3
+# Using nltk instead of spacy for better Windows compatibility
+nltk==3.8.1
+# For text processing
+regex==2023.10.3
+# For handling PDFs
+pdfminer.six==20221105
+# For HTTP requests
+requests==2.31.0
